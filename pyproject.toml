@@ -1,0 +1,12 @@
+[project]
+name = "survey-weighting-nonresponse-kit"
+version = "0.1.0"
+description = "Survey weighting, post-stratification, raking and non-response bias on synthetic data only (stdlib-only POC)."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["survey_weighting"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
