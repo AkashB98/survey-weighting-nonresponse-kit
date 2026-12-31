@@ -1,0 +1,57 @@
+{
+  "kit": "survey-weighting-nonresponse-kit",
+  "passed": 10,
+  "results": [
+    {
+      "detail": "truth=0.5128",
+      "name": "G1 population truth pinned (0.5128 on N=20000, seed 42)",
+      "passed": true
+    },
+    {
+      "detail": "unweighted=0.556442 error=0.043642",
+      "name": "G2 observed case: unweighted is biased by the planted amount (+0.043642)",
+      "passed": true
+    },
+    {
+      "detail": "post_stratified=0.508884",
+      "name": "G3 observed case: post-stratified recovers truth (0.508884, error -0.003916)",
+      "passed": true
+    },
+    {
+      "detail": "raked=0.516315",
+      "name": "G4 observed case: raked recovers truth (0.516315, error +0.003515)",
+      "passed": true
+    },
+    {
+      "detail": "raked ESS=5968.5 deff=1.3017",
+      "name": "G5 ESS / design effect pinned for observed raked (ESS 5968.5, deff 1.3017)",
+      "passed": true
+    },
+    {
+      "detail": "age_group and region weighted shares equal population shares",
+      "name": "G6 raked weights match both population margins to <1e-6",
+      "passed": true
+    },
+    {
+      "detail": "mnar raked=0.658655 error=0.145855",
+      "name": "G7 MNAR case: weighting FAILS, disclosed (raked 0.658655, error +0.145855)",
+      "passed": true
+    },
+    {
+      "detail": "flip_delta=-0.026678 response_rate=0.38845",
+      "name": "G8 delta-shift flip point pinned (-0.026678 for observed raked)",
+      "passed": true
+    },
+    {
+      "detail": "mnar flip_delta=-0.319611",
+      "name": "G9 MNAR sensitivity is not a rescue: flip delta -0.319611 is implausibly large vs MAR case",
+      "passed": true
+    },
+    {
+      "detail": "codes=(0, 1, 2)",
+      "name": "G10 CLI check exit codes 0/1/2 + full report deterministic",
+      "passed": true
+    }
+  ],
+  "total": 10
+}
